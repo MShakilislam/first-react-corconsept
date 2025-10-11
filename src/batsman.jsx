@@ -25,7 +25,7 @@ export default function Batsman() {
             {
                 runs > 50 && <p>Your scour : 50</p>
             }
-            <h1>Scour :{runs}</h1>
+            <h1>Scour : {runs}</h1>
             <button onClick={handlerSingle}>Single</button>
             <button onClick={handla}>Four</button>
             <button onClick={sixhandler}>Six</button>

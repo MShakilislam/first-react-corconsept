@@ -40,10 +40,14 @@
 .read-the-docs {
   color: #888;
 }
-
+.userstyle{
+  border: 2px solid gold;
+  padding: 10px;
+  margin: 10px;
+  border-radius: 10px;
+}
 .student{
   border:  2px solid green;
   border-radius: 10px;
   margin: 10px;
-  width: 600px;
 }
